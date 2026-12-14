@@ -1,0 +1,11 @@
+Task 7 – First Merge Terminal Output
+
+Commands:
+git checkout main
+git merge bug-fix-typo
+
+Terminal output captured for the merge:
+Updating 1c66ec7..5647e89
+Fast-forward
+ README.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
