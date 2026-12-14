@@ -1,0 +1,16 @@
+$ curl -s https://api.github.com/repos/4al25cs150/mcino-Introduction-to-Git-and-GitHub
+{
+  "id": 1496372126,
+  "node_id": "R_kgDOWTDTng",
+  "name": "mcino-Introduction-to-Git-and-GitHub",
+  "full_name": "4al25cs150/mcino-Introduction-to-Git-and-GitHub",
+  "private": false,
+  "owner": {
+    "login": "4al25cs150",
+    "id": 368975655
+  },
+  "fork": true,
+  "parent": {
+    "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub"
+  }
+}
