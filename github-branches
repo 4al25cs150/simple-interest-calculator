@@ -1,0 +1,15 @@
+Task 9 – Git Branches and Status
+
+Command:
+git branch -a
+
+Terminal output:
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/main
+
+Repository:
+4al25cs150/mcino-Introduction-to-Git-and-GitHub
+
+Status:
+The repository currently has one branch, main. The local main branch is checked out, and origin/HEAD points to origin/main.
